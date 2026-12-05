@@ -96,6 +96,24 @@ footer{max-width:720px;margin:26px auto 0;padding:0 14px}
 .it:has(.tw) .p .mn{gap:4px}
 .it:has(.tw) .p .mn button{width:28px;height:28px;font-size:18px}
 .it:has(.tw) .p .mn b{font-size:15px}
+#hrs .cl{background:var(--tint);border:2px solid var(--ac);border-radius:14px;padding:14px 16px;margin:0 0 14px;line-height:1.8;font-weight:700;font-size:15px}
+#hrs .ct{color:var(--pr);font-size:18px;font-weight:900}
+#hrs .cs{color:var(--mu);font-size:13.5px;font-weight:600}
+.go.off{background:#b9b3ae;color:#fff;opacity:.6;pointer-events:none;cursor:not-allowed}
+.go.g.off{color:#fff}
+.multi .ps{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.multi .p{min-width:0;flex:none;min-height:44px;gap:6px;padding:4px 10px 4px 4px}
+.multi .p button{width:32px;height:32px;font-size:22px}
+.multi .pt{font-size:17px}
+.multi .pt small{font-size:12.5px}
+.multi .p:last-child:nth-child(odd){grid-column:1/-1}
+.multi .p:has(.mn.on) .pt small{display:none}
+.multi .p .mn{gap:4px}
+.multi .p .mn button{width:28px;height:28px;font-size:18px}
+.multi .p .mn b{font-size:15px}
+@media(max-width:340px){.multi .p:has(.mn.on){grid-column:1/-1}}
+.hot{display:flex;white-space:nowrap;width:fit-content;align-items:center;gap:5px;margin-top:4px;font-size:12px;font-weight:800;color:#fff;background:var(--ac);border-radius:20px;padding:2px 3px 2px 10px;line-height:1.5}
+.hot b{background:#fff;color:var(--ac);border-radius:50%;width:18px;height:18px;display:grid;place-items:center;font-size:11px;font-weight:900;line-height:1}
 </style></head><body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
 <symbol id="i-phone" viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></symbol>
@@ -150,14 +168,14 @@ footer{max-width:720px;margin:26px auto 0;padding:0 14px}
 };
 var PHONE="201281737065";
 var S=[
-{id:"s",t:"السندوتشات",i:[["همبرجر",[40]],["كبدة",[40]],["بانيه",[40]],["سوسيس",[40]],["لحم مفروم",[40]],["كفتة",[40]],["كرانشي",[50]],["شيش",[50]],["كباب حلة",[50]],["جمبري سوتيه",[100]]]},
-{id:"r",t:"مكرونة ريد صوص",n:"حجم الطبق ثابت — السعر الأعلى = حشو أكتر (في الجمبري: عدد جمبري أكتر)",i:[["بانيه",[120,150,200,250]],["سوسيس",[120,150,200,250]],["لحم مفروم",[120,150,200,250]],["كباب حلة",[150,200,250,300]],["كرانشي",[150,200,250,300]],["كفتة",[150,200,250,300]],["كبدة أسكندراني",[150,200,250,300]],["شيش",[150,200,250,300]],["فراخ مشوية (صدر أو ورك)",[150]],["كبدة مشوية",[200,250,300]],["جمبري",[175,250,300,350]]]},
-{id:"w",t:"مكرونة وايت صوص",n:"حجم الطبق ثابت — السعر الأعلى = حشو أكتر (في الجمبري: عدد جمبري أكتر)",i:[["شيش",[250,300,350,400]],["كرانشي",[250,300,350,400]],["كباب حلة",[250,300,350,400]],["لحم مفروم",[250,300,350,400]],["بانيه",[250,300,350,400]],["جمبري",[250,300,350,400]]]},
-{id:"e",t:"الإضافات",i:[["جمبري سوتيه (كيلو + شوربة + مايونيز + سلطة + مخلل)",[1100]],["جمبري مشوي (كيلو + مايونيز + سلطة + مخلل)",[1100]],["شوربة سي فود",[100,125,150]],["بطاطس مقلية",[40]],["شوربة لحمة",[20]],["مايونيز",[20]],["سلطة",[25]]]}];
+{"id":"s","t":"السندوتشات","i":[["كبدة",[40]],["كباب حلة",[50]],["كفتة",[40]],["همبرجر",[40]],["بانيه",[40]],["سوسيس",[40]],["لحم مفروم",[40]],["كرانشي",[50]],["شيش",[50]],["جمبري سوتيه",[100]]],"top":["كبدة","كباب حلة","كفتة"]},
+{"id":"r","t":"مكرونة ريد صوص","n":"حجم الطبق ثابت — السعر الأعلى = حشو أكتر (في الجمبري: عدد جمبري أكتر)","i":[["جمبري",[175,250,300,350]],["كباب حلة",[150,200,250,300]],["لحم مفروم",[120,150,200,250]],["بانيه",[120,150,200,250]],["سوسيس",[120,150,200,250]],["كرانشي",[150,200,250,300]],["كفتة",[150,200,250,300]],["كبدة أسكندراني",[150,200,250,300]],["شيش",[150,200,250,300]],["فراخ مشوية (صدر أو ورك)",[150]],["كبدة مشوية",[200,250,300]]],"top":["جمبري","كباب حلة","لحم مفروم"]},
+{"id":"w","t":"مكرونة وايت صوص","n":"حجم الطبق ثابت — السعر الأعلى = حشو أكتر (في الجمبري: عدد جمبري أكتر)","i":[["جمبري",[250,300,350,400]],["كباب حلة",[250,300,350,400]],["لحم مفروم",[250,300,350,400]],["شيش",[250,300,350,400]],["كرانشي",[250,300,350,400]],["بانيه",[250,300,350,400]]],"top":["جمبري","كباب حلة","لحم مفروم"]},
+{"id":"e","t":"الإضافات","i":[["جمبري سوتيه (كيلو + شوربة + مايونيز + سلطة + مخلل)",[1100]],["جمبري مشوي (كيلو + مايونيز + سلطة + مخلل)",[1100]],["شوربة سي فود",[100,125,150]],["بطاطس مقلية",[40]],["شوربة لحمة",[20]],["مايونيز",[20]],["سلطة",[25]]]}];
 var cart={},m=document.getElementById("m");
 S.forEach(function(s,si){
 var h='<section class="sec"><button class="cat" onclick="tg(this)"><span class="tt">'+s.t+'<span class="cnt">'+s.i.length+'</span></span><svg class="ic ch"><use href="#i-chev"/></svg></button><div class="list">'+(s.n?'<div class="note">'+s.n+'</div>':'');
-s.i.forEach(function(it,ii){var k=si+'-'+ii;h+='<div class="it'+(it[1].length>1||it[0].length>22?' multi':'')+'">'+(IMG[s.id=="s"?it[0]:s.id+"|"+it[0]]?(s.id=="s"?'<span class="tw">':'')+'<img class="th'+(s.id=="s"?'':' ph')+'" src="'+IMG[s.id=="s"?it[0]:s.id+"|"+it[0]]+'.jpg" onerror="nx(this)" data-k="'+(s.id=="s"?it[0]:s.id+"|"+it[0])+'" alt="">'+(s.id=="s"?'</span>':''):'')+'<div class="nm"'+(it[1].length==1?' onclick="add(\''+k+'\','+it[1][0]+')" style="cursor:pointer"':'')+'>'+it[0]+'</div><div class="ps">'+it[1].map(function(p){return '<div class="p"><span class="mn" id="m'+k+'_'+p+'"><button onclick="rm(\''+k+'\','+p+')">−</button><b></b></span><button onclick="add(\''+k+'\','+p+')">+</button><span class="pt" onclick="add(\''+k+'\','+p+')">'+p+' <small>جنيه</small></span></div>'}).join("")+'</div></div>'});
+s.i.forEach(function(it,ii){var k=si+'-'+ii,rk=(s.top||[]).indexOf(it[0]);h+='<div class="it'+(it[1].length>1||it[0].length>22?' multi':'')+'">'+(IMG[s.id=="s"?it[0]:s.id+"|"+it[0]]?(s.id=="s"?'<span class="tw">':'')+'<img class="th'+(s.id=="s"?'':' ph')+'" src="'+IMG[s.id=="s"?it[0]:s.id+"|"+it[0]]+'.jpg" onerror="nx(this)" data-k="'+(s.id=="s"?it[0]:s.id+"|"+it[0])+'" alt="">'+(s.id=="s"?'</span>':''):'')+'<div class="nm"'+(it[1].length==1?' onclick="add(\''+k+'\','+it[1][0]+')" style="cursor:pointer"':'')+'>'+it[0]+(rk>=0?'<span class="hot"><b>'+(rk+1)+'</b>الأكثر طلباً</span>':'')+'</div><div class="ps">'+it[1].map(function(p){return '<div class="p"><span class="mn" id="m'+k+'_'+p+'"><button onclick="rm(\''+k+'\','+p+')">−</button><b></b></span><button onclick="add(\''+k+'\','+p+')">+</button><span class="pt" onclick="add(\''+k+'\','+p+')">'+p+' <small>جنيه</small></span></div>'}).join("")+'</div></div>'});
 m.insertAdjacentHTML("beforeend",h+'</div></section>')});
 var X=[".jpeg",".png",".webp",".JPG",".JPEG",".PNG"];function nx(i){var n=+(i.dataset.n||0);if(n>=X.length){i.onerror=null;return}i.dataset.n=n+1;i.src=i.src.replace(/\.[A-Za-z]+$/,"")+X[n]}
 function tg(b){b.classList.toggle("open");b.nextElementSibling.classList.toggle("open")}
@@ -169,8 +187,8 @@ function rm(k,p){var key=k+"|"+p;if(cart[key]){cart[key].q--;if(cart[key].q<=0)d
 function upd(){document.querySelectorAll(".mn").forEach(function(e){var a=e.id.slice(1).split("_"),c=cart[a[0]+"|"+a[1]],q=c?c.q:0;e.classList.toggle("on",q>0);e.querySelector("b").textContent=q});var r=tot(),b=document.getElementById("bar");b.style.display=r[1]?"flex":"none";b.innerHTML='<span class="bl"><svg class="ic"><use href="#i-cart"/></svg>السلة ('+r[1]+')</span><span>'+r[0]+' جنيه</span>';if(!r[1])document.getElementById("sh").style.display="none"}
 function openCart(){var r=tot();if(!r[1])return;var h='<h3>سلة الطلبات</h3>';
 for(var k in cart){var c=cart[k];h+='<div class="row"><div>'+c.n+'<div class="nt" style="padding:2px 0 0">'+c.p+' جنيه</div></div><div class="q"><button onclick="ch(\''+k+'\',1)">+</button><span>'+c.q+'</span><button onclick="ch(\''+k+'\',-1)">−</button></div></div>'}
-h+='<div class="sm"><span>إجمالي الأصناف</span><span>'+r[0]+' جنيه</span></div><div style="display:flex;gap:8px;margin:12px 0 4px"><label class="op"><input type="radio" name="md" id="md" onchange="setM(\'d\')"><svg class="ic"><use href="#i-truck"/></svg>توصيل</label><label class="op"><input type="radio" name="md" id="mp" onchange="setM(\'p\')"><svg class="ic"><use href="#i-store"/></svg>استلام من المطعم</label></div><div id="sum"></div><input id="nm" placeholder="الاسم"><input id="ad" placeholder="العنوان"><textarea id="nt" rows="2" placeholder="ملاحظات (اختياري)"></textarea><a class="go" id="wa" target="_blank" rel="noopener" href="#" onclick="return prep()"><svg class="ic"><use href="#i-send"/></svg>إرسال الطلب على واتساب</a><button class="go g" onclick="cp()"><svg class="ic"><use href="#i-copy"/></svg>نسخ الطلب</button>';
-document.getElementById("bx").innerHTML=h;document.getElementById("sh").style.display="block";setM(MODE);document.getElementById("bx").oninput=ref}
+h+='<div class="sm"><span>إجمالي الأصناف</span><span>'+r[0]+' جنيه</span></div><div style="display:flex;gap:8px;margin:12px 0 4px"><label class="op"><input type="radio" name="md" id="md" onchange="setM(\'d\')"><svg class="ic"><use href="#i-truck"/></svg>توصيل</label><label class="op"><input type="radio" name="md" id="mp" onchange="setM(\'p\')"><svg class="ic"><use href="#i-store"/></svg>استلام من المطعم</label></div><div id="sum"></div><input id="nm" placeholder="الاسم"><input id="ad" placeholder="العنوان"><textarea id="nt" rows="2" placeholder="ملاحظات (اختياري)"></textarea><div class="note" id="cn" style="display:none">المطعم مقفول حالياً (مواعيد العمل من 7 مساءً حتى 4 فجراً، والأحد إجازة). تقدر تبعت طلبك، والرد عليه بيكون في مواعيد العمل.</div><a class="go" id="wa" target="_blank" rel="noopener" href="#" onclick="return prep()"><svg class="ic"><use href="#i-send"/></svg>إرسال الطلب على واتساب</a><button class="go g" id="cpb" onclick="cp()"><svg class="ic"><use href="#i-copy"/></svg>نسخ الطلب</button>';
+document.getElementById("bx").innerHTML=h;document.getElementById("sh").style.display="block";setM(MODE);document.getElementById("bx").oninput=ref;lk()}
 var MODE="d";
 function setM(x){MODE=x;_s(x);ref()}
 function ref(){var w=document.getElementById("wa");if(w)w.href="https://wa.me/"+PHONE+"?text="+encodeURIComponent(msg())}
@@ -184,6 +202,16 @@ function msg(){var t="طلب جديد:\n";for(var k in cart){var c=cart[k];t+="�
 var s=tot()[0];t+="\n"+(MODE=="d"?"الإجمالي بدون توصيل: "+s+" جنيه\nطريقة الاستلام: توصيل":"الإجمالي: "+s+" جنيه\nطريقة الاستلام: من المطعم")+"\nالاسم: "+document.getElementById("nm").value+(MODE=="d"?"\nالعنوان: "+document.getElementById("ad").value:"");
 var n=document.getElementById("nt").value;if(n)t+="\nملاحظات: "+n;
 return t}
-function prep(){document.getElementById("wa").href="https://wa.me/"+PHONE+"?text="+encodeURIComponent(msg());return true}
-function cp(){var t=msg();if(navigator.clipboard){navigator.clipboard.writeText(t).then(function(){alert("تم نسخ الطلب، ابعته على واتساب 01281737065")},function(){prompt("انسخ الطلب:",t)})}else{prompt("انسخ الطلب:",t)}}
+function prep(){if(st()=="off")return false;document.getElementById("wa").href="https://wa.me/"+PHONE+"?text="+encodeURIComponent(msg());return true}
+function cp(){if(st()=="off")return;var t=msg();if(navigator.clipboard){navigator.clipboard.writeText(t).then(function(){alert("تم نسخ الطلب، ابعته على واتساب 01281737065")},function(){prompt("انسخ الطلب:",t)})}else{prompt("انسخ الطلب:",t)}}
+function cairo(){var d=new Date(),w,h,mi;try{var o={};new Intl.DateTimeFormat("en-US",{timeZone:"Africa/Cairo",weekday:"short",hour:"numeric",minute:"numeric",hour12:false}).formatToParts(d).forEach(function(x){o[x.type]=x.value});w=["Sun","Mon","Tue","Wed","Thu","Fri","Sat"].indexOf(o.weekday);h=(+o.hour)%24;mi=+o.minute;if(w<0||isNaN(h))throw 0}catch(e){w=d.getDay();h=d.getHours();mi=d.getMinutes()}return[w,h,mi]}
+function st(){var c=cairo(),w=c[0],h=c[1];if((w==0&&h>=4)||(w==1&&h<4))return"off";if(h>=19||h<3)return"open";return"late"}
+var HR="مواعيد العمل: من 7 مساءً حتى 3 فجراً";
+function lk(){var t=st(),w=document.getElementById("wa"),c=document.getElementById("cpb"),n=document.getElementById("cn");if(!w)return;
+w.classList.toggle("off",t=="off");c.classList.toggle("off",t=="off");c.disabled=t=="off";w.setAttribute("aria-disabled",t=="off"?"true":"false");
+n.style.display=t=="open"?"none":"block";n.textContent=t=="off"?"الأحد إجازة، والإرسال متوقف اليوم.":"المطعم مقفول حالياً ("+HR+"). تقدر تبعت طلبك، والرد عليه بيكون في مواعيد العمل."}
+function hrs(){var t=st(),e=document.getElementById("hrs");if(!e){e=document.createElement("div");e.id="hrs";m.insertBefore(e,m.firstChild)}
+e.innerHTML=t=="open"?"":t=="off"?'<div class="cl"><div class="ct">الأحد إجازة</div><div>'+HR+'، من الاثنين إلى السبت.</div><div class="cs">تقدر تتفرج على المنيو، والإرسال متوقف اليوم.</div></div>':'<div class="cl"><div class="ct">المطعم مقفول حالياً</div><div>'+HR+'.</div><div class="cs">تقدر تتفرج على المنيو وتبعت طلبك، والرد عليه بيكون في مواعيد العمل.</div></div>';lk()}
+hrs();setInterval(hrs,30000);
 </script><div id="lb"><b>×</b><img alt=""></div><script>document.addEventListener("click",function(e){var im=e.target.closest&&e.target.closest("img.th"),lb=document.getElementById("lb");if(im){var k=im.getAttribute("data-k");lb.querySelector("img").src=im.src;lb.classList.add("on")}else if(lb.classList.contains("on")){lb.classList.remove("on")}});</script></body></html>
+
